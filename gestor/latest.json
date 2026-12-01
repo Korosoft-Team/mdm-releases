@@ -1,11 +1,11 @@
 {
-  "version": "0.1.12",
-  "notes": "Version 0.1.12",
-  "pub_date": "2026-12-01T01:44:10Z",
+  "version": "0.1.13",
+  "notes": "Version 0.1.13",
+  "pub_date": "2026-12-01T16:31:53Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2k4N3JYMzNrbTBlOCtXYkg5RVRiN1JlZVpsczVvQjJ6ckNwZWo2QmJ3dE1IemtIWCsyc3FJTzdlemxlRDFwNEV4UnBYVjJTdG5ac2N2d3lvY0dYVXlzV052NTZyQmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg5NDM1CWZpbGU6TURNIE11bHRpQ3VsdHVyZS5QbGF5IC0gR2VzdG9yXzAuMS4xMl94NjQtc2V0dXAuZXhlCllTY3JmV0dPUDN1S0VMcmpSQTRVbTlKcjNkbldLWTdqZmJQc1gzenBtcU43aG8xNFJIM1lrUmdjMC9NZ0FXRllYK1lxNVY4NEx4WTVnOE9QTVVzNENRPT0K",
-      "url": "https://github.com/Korosoft-Team/mdm-releases/releases/download/gestor-v0.1.12/MDM.MultiCulture.Play.-.Gestor_0.1.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2k4N3JYMzNrbSsrMGNCZ1ZGa2dTN1F0dWlHVm02RDRPcXlYdStUY0o5dnZGNkFyclRjTzlTaFdYZDJ3U056ZTRzczllNlVreWhySEc0S1JRQlh6MzFrWmRtb1dQSHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQyNjk3CWZpbGU6TURNIE11bHRpQ3VsdHVyZS5QbGF5IC0gR2VzdG9yXzAuMS4xM194NjQtc2V0dXAuZXhlClE3SEJTRWR0TDdMNGl4ZHhPT21Bclp4ZXVkeU5Ja29RRUtwMmp5RWJlbFdpYlhlUjZ1QTlHdTdCVXhVWGJoZHpybHVtRzdZSmZlZ0Mxang5WWs0ckNRPT0K",
+      "url": "https://github.com/Korosoft-Team/mdm-releases/releases/download/gestor-v0.1.13/MDM.MultiCulture.Play.-.Gestor_0.1.13_x64-setup.exe"
     }
   }
 }
