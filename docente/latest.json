@@ -1,11 +1,11 @@
 {
-  "version": "0.1.17",
-  "notes": "Version 0.1.17",
-  "pub_date": "2026-12-15T00:13:30Z",
+  "version": "0.1.18",
+  "notes": "Version 0.1.18",
+  "pub_date": "2026-12-15T08:34:31Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd0JVbnd3eWpYRHZuQmM1NEZFQXcyZHRjTmtoWkJMVjZ5dnkzYnVzNU5jS09kdXB5dUNERFdkejhGbTY0RDVjclRvY0FwVHhPVVh2QUdPUHdxczBZU3dMeklSTTVPdndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjkzNTk3CWZpbGU6TURNIE11bHRpQ3VsdHVyZS5QbGF5IC0gRG9jZW50ZV8wLjEuMTdfeDY0LXNldHVwLmV4ZQpYZ2tRTXF0aWFkQ0s5NzBuZ3c0M0VmQ2ptQmlrZktlc24ybVE5NnFYWDBHSEp3SG1VdEVQZkhLRWRwNkQzZHZiRWt0WXF4UEplT3RJT2JPUjEwWjZBUT09Cg==",
-      "url": "https://github.com/Korosoft-Team/mdm-releases/releases/download/docente-v0.1.17/MDM.MultiCulture.Play.-.Docente_0.1.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd0JVbnd3eWpYRHMzVWNjM0wrVkxMcWJ4dm9lcEIvMWVpV2cvMUVTZ1E1dEQrTUJ6a0FOYXhtRzZYQndOa25XSHBZMm9Sb0NTWjd2WlA0U3hyOHphVGZYZ280TDF4N3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIzNjYyCWZpbGU6TURNIE11bHRpQ3VsdHVyZS5QbGF5IC0gRG9jZW50ZV8wLjEuMThfeDY0LXNldHVwLmV4ZQpTdm55c1VFTjhvbTB0aVZQUXA1c0I5M3BqSXNGQ2hTemI0UWRSVkdKVVE4c2VPS3dJYVZ3ODlpR0ludTk0K01oajgrOHlZMmt2akVpTm93M2NKYmZBdz09Cg==",
+      "url": "https://github.com/Korosoft-Team/mdm-releases/releases/download/docente-v0.1.18/MDM.MultiCulture.Play.-.Docente_0.1.18_x64-setup.exe"
     }
   }
 }
