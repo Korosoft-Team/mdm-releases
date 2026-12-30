@@ -1,0 +1,42 @@
+name: Publicar canal de actualizaciones (Pages)
+
+on:
+  push:
+    branches: [updates]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: [self-hosted, Linux, X64, mdm-releases]
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Preparar sitio estático
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          for item in docente estudiante gestor README.md; do
+            if [ -e "$item" ]; then cp -R "$item" _site/; fi
+          done
+          touch _site/.nojekyll
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
+      - name: Subir artefacto de Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Desplegar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
