@@ -11,12 +11,12 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-self-hosted
   cancel-in-progress: false
 
 jobs:
   deploy:
-    runs-on: [self-hosted, Linux, X64, mdm-releases]
+    runs-on: [self-hosted, linux, x64]
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
